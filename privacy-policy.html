@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chính sách quyền riêng tư</title>
+<style>
+  :root {
+    --background: #FFF6EC;
+    --surface: #FFFFFF;
+    --text-primary: #2B1B12;
+    --text-secondary: #8A7A6D;
+    --accent: #F2708A;
+    --border: #EFE2D3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text-primary);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 20px 96px;
+  }
+  header {
+    margin-bottom: 32px;
+  }
+  h1 {
+    font-size: 32px;
+    font-weight: 800;
+    margin: 0 0 8px;
+  }
+  .updated {
+    color: var(--text-secondary);
+    font-size: 14px;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px 28px 8px;
+  }
+  section {
+    margin-bottom: 28px;
+  }
+  h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--accent);
+    margin: 0 0 10px;
+  }
+  h3 {
+    font-size: 15px;
+    font-weight: 700;
+    margin: 16px 0 6px;
+  }
+  p, li {
+    font-size: 15px;
+    color: var(--text-primary);
+  }
+  ul {
+    padding-left: 20px;
+    margin: 8px 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 4px;
+    font-size: 14px;
+  }
+  th, td {
+    text-align: left;
+    padding: 8px 10px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    color: var(--text-secondary);
+    font-weight: 700;
+    font-size: 12px;
+    text-transform: uppercase;
+  }
+  .notice {
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 18px;
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin-bottom: 32px;
+  }
+  a { color: var(--accent); }
+  footer {
+    margin-top: 40px;
+    font-size: 13px;
+    color: var(--text-secondary);
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Chính sách quyền riêng tư</h1>
+    <div class="updated">Cập nhật lần cuối: [12/08/2026]</div>
+  </header>
+
+  <div class="notice">
+    Đây là bản dự thảo chính sách quyền riêng tư, soạn dựa trên dữ liệu thực tế mà hệ thống thu thập. Trước khi phát hành chính thức, khuyến nghị nhờ luật sư rà soát để đảm bảo tuân thủ Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân và các quy định pháp luật liên quan khác.
+  </div>
+
+  <div class="card">
+
+    <section>
+      <h2>1. Giới thiệu</h2>
+      <p>Chính sách này giải thích dữ liệu cá nhân nào [Tên ứng dụng] ("Ứng dụng") thu thập, vì sao thu thập, cách sử dụng và bảo vệ, cũng như quyền của bạn đối với dữ liệu đó.</p>
+    </section>
+
+    <section>
+      <h2>2. Dữ liệu chúng tôi thu thập</h2>
+      <table>
+        <tr><th>Loại dữ liệu</th><th>Mô tả</th></tr>
+        <tr><td>Thông tin đăng nhập</td><td>Email và định danh tài khoản Google (qua đăng nhập Google), không lưu mật khẩu.</td></tr>
+        <tr><td>Hồ sơ cá nhân</td><td>Tên, tuổi, giới thiệu bản thân (bio), ảnh đại diện.</td></tr>
+        <tr><td>Dữ liệu kết nối gần</td><td>Mã định danh Bluetooth tạm thời (BLE token, tự làm mới định kỳ) và bản ghi "phát hiện" (sighting) khi thiết bị của bạn ở gần thiết bị khác có bật chế độ hiển thị.</td></tr>
+        <tr><td>Lời mời kết bạn & bạn bè</td><td>Danh sách lời mời đã gửi/nhận, danh sách bạn bè đã kết nối.</td></tr>
+        <tr><td>Tin nhắn</td><td>Nội dung tin nhắn trao đổi với bạn bè trong Ứng dụng.</td></tr>
+        <tr><td>Danh sách chặn</td><td>Người dùng bạn đã chặn.</td></tr>
+      </table>
+      <p><strong>Chúng tôi không thu thập vị trí GPS hoặc bản đồ của bạn dưới bất kỳ hình thức nào.</strong> Tính năng phát hiện người gần chỉ dựa vào tín hiệu Bluetooth tầm ngắn (~30 mét), không cho biết vị trí địa lý chính xác.</p>
+    </section>
+
+    <section>
+      <h2>3. Mục đích sử dụng dữ liệu</h2>
+      <ul>
+        <li>Xác thực tài khoản và duy trì phiên đăng nhập.</li>
+        <li>Hiển thị hồ sơ của bạn cho những người dùng ở gần khi bạn bật chế độ hiển thị.</li>
+        <li>Vận hành tính năng kết bạn, trò chuyện, chặn người dùng.</li>
+        <li>Kiểm duyệt nội dung ảnh đại diện nhằm ngăn nội dung không phù hợp.</li>
+        <li>Bảo trì, khắc phục sự cố và cải thiện Ứng dụng.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Chia sẻ dữ liệu với bên thứ ba</h2>
+      <p>Chúng tôi không bán hoặc cho thuê dữ liệu cá nhân của bạn. Dữ liệu chỉ được xử lý bởi các bên sau, phục vụ vận hành Ứng dụng:</p>
+      <ul>
+        <li><strong>Google</strong> — dùng để xác thực đăng nhập (OAuth).</li>
+        <li><strong>Nhà cung cấp hạ tầng máy chủ và lưu trữ dữ liệu</strong> (cơ sở dữ liệu, lưu trữ ảnh đại diện) — chỉ đóng vai trò lưu trữ, không tự ý sử dụng dữ liệu cho mục đích khác.</li>
+      </ul>
+      <p>Việc kiểm duyệt ảnh đại diện được thực hiện bằng hệ thống tự vận hành nội bộ, ảnh <strong>không được gửi ra dịch vụ bên thứ ba nào</strong> để phân tích.</p>
+    </section>
+
+    <section>
+      <h2>5. Thời gian lưu trữ</h2>
+      <p>Dữ liệu được lưu trữ trong suốt thời gian bạn còn sử dụng tài khoản. Mã định danh Bluetooth (BLE token) có hiệu lực ngắn hạn (khoảng 20 phút) và tự động làm mới. Khi bạn xóa tài khoản, toàn bộ dữ liệu liên quan sẽ bị xóa vĩnh viễn khỏi hệ thống, bao gồm cả ảnh đại diện đã lưu trữ.</p>
+    </section>
+
+    <section>
+      <h2>6. Quyền của bạn</h2>
+      <ul>
+        <li><strong>Truy cập và chỉnh sửa:</strong> bạn có thể xem và cập nhật tên, tuổi, bio, ảnh đại diện bất kỳ lúc nào trong mục Profile.</li>
+        <li><strong>Xóa dữ liệu:</strong> bạn có thể xóa tài khoản trong mục Cài đặt; thao tác này xóa vĩnh viễn toàn bộ dữ liệu liên quan, không thể khôi phục.</li>
+        <li><strong>Kiểm soát hiển thị:</strong> bạn có thể tắt chế độ "Hiển thị với người xung quanh" bất kỳ lúc nào để ngừng bị phát hiện qua Bluetooth.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Bảo mật</h2>
+      <p>Chúng tôi áp dụng các biện pháp kỹ thuật hợp lý (mã hóa kết nối, kiểm soát truy cập theo từng người dùng ở tầng cơ sở dữ liệu) để bảo vệ dữ liệu của bạn. Tuy nhiên không có hệ thống nào an toàn tuyệt đối; bạn nên bảo mật tài khoản Google của mình cẩn thận.</p>
+    </section>
+
+    <section>
+      <h2>8. Trẻ em</h2>
+      <p>Ứng dụng không dành cho người dưới 18 tuổi. Chúng tôi không cố ý thu thập dữ liệu từ trẻ em.</p>
+    </section>
+
+    <section>
+      <h2>9. Thay đổi chính sách</h2>
+      <p>Chính sách này có thể được cập nhật theo thời gian. Thay đổi quan trọng sẽ được thông báo trong Ứng dụng trước khi có hiệu lực.</p>
+    </section>
+
+    <section>
+      <h2>10. Liên hệ</h2>
+      <p>Nếu bạn có câu hỏi về chính sách này hoặc muốn thực hiện quyền của mình đối với dữ liệu cá nhân, vui lòng liên hệ qua mục Hỗ trợ trong Ứng dụng.</p>
+    </section>
+
+  </div>
+
+  <footer>© [Năm] [Tên công ty/Chủ sở hữu ứng dụng]. Bảo lưu mọi quyền.</footer>
+</div>
+</body>
+</html>
